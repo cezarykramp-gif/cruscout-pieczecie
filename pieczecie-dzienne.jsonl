@@ -4,3 +4,4 @@
 {"day": "2026-11-29", "earliest_end_at": "2026-11-29T19:05:06Z", "edition_id": 7, "edition_sha256": "dcaa56b03d3d691b020f21a6d90e85d4b5979e10e76b1a1bab377b94352bdb1b", "issued_at": "2026-11-29T08:35:04Z", "item_count": 5, "kind": "daily"}
 {"day": "2026-11-30", "earliest_end_at": "2026-11-30T19:00:00Z", "edition_id": 9, "edition_sha256": "bc69de74fff5f11b09c571271ca9c913e03ac64259bc5dc2d595c729181df28f", "issued_at": "2026-11-30T08:35:18Z", "item_count": 5, "kind": "daily"}
 {"day": "2026-12-01", "earliest_end_at": "2026-12-01T19:11:38Z", "edition_id": 10, "edition_sha256": "9ceb26c6a8e31ef05f41286a0afab0ced9d06961549c23e0bca41a1103ff7271", "issued_at": "2026-12-01T08:35:25Z", "item_count": 5, "kind": "daily"}
+{"day": "2026-12-02", "earliest_end_at": "2026-12-02T19:01:55Z", "edition_id": 11, "edition_sha256": "924dadc675dd05849d3d5c420d495c2ccce635396d7b7942b2b5931accf78932", "issued_at": "2026-12-02T08:35:00Z", "item_count": 5, "kind": "daily"}

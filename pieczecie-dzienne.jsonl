@@ -26,3 +26,4 @@
 {"day": "2026-12-21", "earliest_end_at": "2026-12-21T19:14:45Z", "edition_id": 33, "edition_sha256": "e80204b67c4cfced24d37d4cb580a9ea11b765a0e5040ae961e72ab9fc9d1c92", "issued_at": "2026-12-21T08:35:24Z", "item_count": 5, "kind": "daily"}
 {"day": "2026-12-22", "earliest_end_at": "2026-12-22T19:08:20Z", "edition_id": 34, "edition_sha256": "ed50672472d9c6d584a74f686e880f7da73f96c05d0da3a51d01e2beb0803f62", "issued_at": "2026-12-22T08:35:12Z", "item_count": 5, "kind": "daily"}
 {"day": "2026-12-23", "earliest_end_at": "2026-12-23T19:10:45Z", "edition_id": 35, "edition_sha256": "4c110ec5925c9854976ea05578d439934e4e80132b164cd657509ce6dc95dd1b", "issued_at": "2026-12-23T08:35:01Z", "item_count": 5, "kind": "daily"}
+{"day": "2026-12-24", "earliest_end_at": "2026-12-24T18:18:24Z", "edition_id": 36, "edition_sha256": "14a9eac4f48367728f5afc64b6714d5b114d4f418095fcf6a5e55ea2f0dafbb9", "issued_at": "2026-12-24T08:35:12Z", "item_count": 5, "kind": "daily"}
